@@ -1,7 +1,7 @@
 {
   "name": "image-production",
   "description": "Claude Code plugin for image editing, batch operations, format conversion, and filesystem organisation of image libraries — bucket by resolution, aspect ratio, orientation, format, EXIF capture time, camera, and dedupe duplicates / near-duplicates.",
-  "version": "2.4.2",
+  "version": "2.5.0",
   "author": {
     "name": "Daniel Rosehill",
     "email": "public@danielrosehill.com",
@@ -51,13 +51,24 @@
     "./skills/pdf-extract-embedded-images/SKILL.md",
     "./skills/read-metadata/SKILL.md",
     "./skills/set-metadata/SKILL.md",
-    "./skills/batch-set-copyright/SKILL.md"
+    "./skills/batch-set-copyright/SKILL.md",
+    "./skills/remove-background/SKILL.md",
+    "./skills/remove-background-two-pass/SKILL.md",
+    "./skills/remove-background-batch/SKILL.md",
+    "./skills/refine-mask-interactive/SKILL.md",
+    "./skills/install-dolphin-action/SKILL.md",
+    "./skills/uninstall-dolphin-action/SKILL.md",
+    "./skills/configure-rmbg/SKILL.md",
+    "./skills/install-rembg/SKILL.md",
+    "./skills/list-rmbg-models/SKILL.md"
   ],
   "keywords": [
     "media-editing",
     "image-editing",
     "image-production",
     "filesystem-organisation",
-    "exif"
+    "exif",
+    "background-removal",
+    "rembg"
   ]
 }

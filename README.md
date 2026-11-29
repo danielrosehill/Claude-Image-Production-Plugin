@@ -68,6 +68,14 @@ A Claude Code plugin for image editing, batch operations, format conversion, and
 - **svg-to-raster** — rasterize SVG to PNG / PDF / PS via [CairoSVG](https://github.com/Kozea/CairoSVG) (in the plugin venv). Scale, explicit dimensions, DPI, transparent or solid background. See `skills/svg-to-raster/SKILL.md`.
 - **vectorize** — trace raster images (PNG / JPEG) to SVG via [vtracer](https://github.com/visioncortex/vtracer) (in the plugin venv). Colour or binary mode, tunable speckle filter and layer difference. Companion to `svg-to-raster`. See `skills/vectorize/SKILL.md`.
 
+- **remove-background**, **remove-background-two-pass**, **remove-background-batch**, **refine-mask-interactive** — rembg background removal via the [`Quick-RMBG`](https://github.com/danielrosehill/Quick-RMBG) CLI (`quick-rmbg`): single image, two-pass for clean edges, whole folder, iterative mask cleanup. `/image-production:bg-removal` routes to these.
+- **install-rembg**, **configure-rmbg**, **list-rmbg-models** — install/upgrade `quick-rmbg`, edit `~/.config/quick-rmbg/config.json`, model quick reference.
+- **install-dolphin-action**, **uninstall-dolphin-action** — KDE Dolphin right-click "remove background" service menu (`assets/dolphin/quick-rmbg.desktop`).
+
+## Companion plugins
+
+- `gimp` ([danielrosehill/Claude-GIMP-Plugin](https://github.com/danielrosehill/Claude-GIMP-Plugin)) — suggested companion for GIMP / Script-Fu batch work. Self-standing: install it separately; this plugin does not depend on it.
+
 ## Dependencies
 
 - **ImageMagick** (`identify`, `convert`) — for dimension probing and basic editing
@@ -84,6 +92,8 @@ All organisation commands:
 - Prefer symlinks or CSV manifests over physical moves for large batches.
 - Log every run to `notes/{command-name}-{timestamp}.md`.
 - Never delete — the disposal bucket is `archive/` or `small/`, and the user decides when to empty it.
+
+Absorbed background-removal (Claude-Background-Removal-Plugin) on 2026-11-29. Its full history is in that repo; leftovers are in `earlier/Claude-Background-Removal-Plugin/`.
 
 ## Author
 
